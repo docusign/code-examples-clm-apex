@@ -4,7 +4,7 @@
 
 public class DocuSignRESTUtility {
 
-    //Get Rest Configuration Setings from Custom Metadata provided as a part of the installation source 
+    //Get Rest Configuration Settings from Custom Metadata provided as a part of the installation source 
     private static Map<String, DocuSignRESTSettings__mdt> settingsMap { 
         //Getter Method
         get {
